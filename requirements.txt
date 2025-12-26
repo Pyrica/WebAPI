@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlmodel
+SQLAlchemy
+aiosqlite
+httpx
+nats-py
